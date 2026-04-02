@@ -1,0 +1,33 @@
+{
+  "campaign_title": "Core Shipping | Open Positions",
+  "issue_date": "02/04/2026",
+  "intro_text": "Please find below our current open coaster positions. We would be pleased to receive your suitable cargo ideas and enquiries.",
+  "contact_email": "chartering@core-shipping.com",
+  "website_url": "https://www.core-shipping.com",
+  "positions": [
+    {
+      "vessel_name": "MV HELEN ANNA",
+      "dwcc": "3480",
+      "cbft": "162,000",
+      "open_port": "MARMARA",
+      "open_date": "03/04",
+      "spec_url": "https://example.com/helen-anna-spec"
+    },
+    {
+      "vessel_name": "MV VENTURA",
+      "dwcc": "3500",
+      "cbft": "185,000",
+      "open_port": "ARAG",
+      "open_date": "30/03",
+      "spec_url": "https://example.com/ventura-spec"
+    },
+    {
+      "vessel_name": "MV VITALITY",
+      "dwcc": "3800",
+      "cbft": "210,000",
+      "open_port": "PORTUGAL",
+      "open_date": "31/04",
+      "spec_url": "https://example.com/vitality-spec"
+    }
+  ]
+}
