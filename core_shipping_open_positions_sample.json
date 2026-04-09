@@ -1,33 +1,33 @@
 {
-  "campaign": {
-    "brand_label": "CORE SHIPPING",
-    "title": "Open Coaster Positions",
-    "issue_date": "02/04/2026",
-    "intro_text": "Please find below our current open coaster positions. We would be pleased to receive your suitable cargo ideas and enquiries.",
-    "preheader_text": "Current open coaster positions from Core Shipping."
-  },
-  "contact": {
-    "email": "chartering@core-shipping.com",
-    "phone": "+90 (216) 392 20 10",
-    "website_url": "https://www.core-shipping.com",
-    "website_label": "www.core-shipping.com",
-    "linkedin_url": "https://www.linkedin.com",
-    "youtube_url": "https://www.youtube.com"
-  },
-  "positions": [
-    {
-      "vessel_name": "MV HELEN ANNA",
-      "dwcc": "3480",
-      "cbft": "162,000",
-      "open_port": "MARMARA",
-      "open_date": "03/04"
-    },
-    {
-      "vessel_name": "MV VENTURA",
-      "dwcc": "3500",
-      "cbft": "185,000",
-      "open_port": "ARAG",
-      "open_date": "30/03"
+  "feed": {
+    "core_shipping_open_positions": {
+      "campaign": {
+        "brand_label": "CORE SHIPPING",
+        "title": "Open Coaster Positions",
+        "issue_date": "02/04/2026",
+        "intro_text": "Please find below our current open coaster positions.",
+        "preheader_text": "Current open coaster positions from Core Shipping."
+      },
+      "contact": {
+        "email": "chartering@core-shipping.com",
+        "phone": "+90 (216) 392 20 10"
+      },
+      "positions": [
+        {
+          "vessel_name": "MV HELEN ANNA",
+          "dwcc": "3480",
+          "cbft": "162,000",
+          "open_port": "MARMARA",
+          "open_date": "03/04"
+        },
+        {
+          "vessel_name": "MV VENTURA",
+          "dwcc": "3500",
+          "cbft": "185,000",
+          "open_port": "ARAG",
+          "open_date": "30/03"
+        }
+      ]
     }
-  ]
+  }
 }
