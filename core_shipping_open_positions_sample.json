@@ -1,12 +1,19 @@
 {
-  "campaign_title": "Open Coaster Positions",
-  "brand_label": "CORE SHIPPING",
-  "issue_date": "02/04/2026",
-  "intro_text": "Please find below our current open coaster positions. We would be pleased to receive your suitable cargo ideas and enquiries.",
-  "contact_email": "chartering@core-shipping.com",
-  "contact_phone": "+90 (216) 392 20 10",
-  "website_url": "https://www.core-shipping.com",
-  "website_label": "www.core-shipping.com",
+  "campaign": {
+    "brand_label": "CORE SHIPPING",
+    "title": "Open Coaster Positions",
+    "issue_date": "02/04/2026",
+    "intro_text": "Please find below our current open coaster positions. We would be pleased to receive your suitable cargo ideas and enquiries.",
+    "preheader_text": "Current open coaster positions from Core Shipping."
+  },
+  "contact": {
+    "email": "chartering@core-shipping.com",
+    "phone": "+90 (216) 392 20 10",
+    "website_url": "https://www.core-shipping.com",
+    "website_label": "www.core-shipping.com",
+    "linkedin_url": "https://www.linkedin.com",
+    "youtube_url": "https://www.youtube.com"
+  },
   "positions": [
     {
       "vessel_name": "MV HELEN ANNA",
